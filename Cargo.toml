@@ -10,8 +10,14 @@ edition = "2018"
 categories = ["cryptography::cryptocurrencies", "development-tools::testing"]
 
 [dependencies]
-bitcoind = { version = "0.36.0" }
-electrum-client = { version = "0.20.0", default-features = false }
+
+# view configuration for "kellnr-denver-space":
+#   cat .cargo/config.toml
+#bitcoind = { version = "0.36.0" }
+#electrum-client = { version = "0.20.0", default-features = false }
+bitcoind = { version = "0.36.1", registry = "kellnr-denver-space" }
+electrum-client = { version = "0.24.0", default-features = false, registry = "kellnr-denver-space" }
+
 log = { version = "0.4" }
 which = { version = "4.2.5" }
 
